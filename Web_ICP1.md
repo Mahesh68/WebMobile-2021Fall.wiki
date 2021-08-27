@@ -12,17 +12,25 @@ Repository created in github and cloned into local machine.
 ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson1/Sourcecode/images/2_Clone_repository.png)
 
 3. After that installed the github desktop app and logged in with the github account that was created earlier. Created a demo file and sync to local
+
+ * Created a “Demo.txt” file and commit to main branch
+
  ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_commit_main.png)
- * Cloned the remote repository thats created to the local from github desktop app.
+
+ * Sync repository
+
  ![Sync](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_sync.png)
 
 4. HTML document created
+
 ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/4_html.png)
 
 5. README.MD file
+
 ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/5_readme.png)
 
 6. Created a wiki page
+
 ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/6_wiki.png)
 
 7. Branch created “test-branch”
