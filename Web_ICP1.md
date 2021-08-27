@@ -8,7 +8,8 @@ Welcome to the Webprogramming5552 wiki of ICP1!
 ![git hub account](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/2_github_account.png)
 
 Repository created in github and cloned into local machine.
-![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/2_github_account.png)
+
+![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson1/Sourcecode/images/2_Clone_repository.png)
 
 3. After that installed the github desktop app and logged in with the github account that was created earlier. Created a demo file and sync to local
  ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_commit_main.png)
