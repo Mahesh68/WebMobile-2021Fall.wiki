@@ -2,13 +2,13 @@ Welcome to the Webprogramming5552 wiki of ICP1!
 
 **# Webstorm installation**
 
-> 1. WebStorm installed on my machine
+1. WebStorm installed on my machine
 
 > ![Webstorm](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/1_Webstorm_Installation.png)
 
 **# Github account and repository management**
 
-> 2. In this ICP1, I have created a github account and a repository in the github. 
+2. In this ICP1, I have created a github account and a repository in the github. 
 
 > ![git hub account](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/2_github_account.png)
 
@@ -18,7 +18,7 @@ Welcome to the Webprogramming5552 wiki of ICP1!
 
 **# Files creation and updating local and remote repositories**
 
-> 3. Created a demo file and sync to local
+3. Created a demo file and sync to local
 
 >  * Created a “Demo.txt” file and commit to main branch
 
