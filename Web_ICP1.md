@@ -8,34 +8,36 @@ Welcome to the Webprogramming5552 wiki of ICP1!
 
 **# Github account and repository management**
 
-2. In this ICP1, I have created a github account and a repository in the github. 
+> 2. In this ICP1, I have created a github account and a repository in the github. 
 
-![git hub account](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/2_github_account.png)
+> ![git hub account](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/2_github_account.png)
 
-Cloned the created repository into local machine using github desktop app. Also created two more repositories for a demo purpose. Fork the **webandmobile** repository from instructor github to make the folder structure relatable to the content.
+> Cloned the created repository into local machine using github desktop app. Also created two more repositories for a demo purpose. Fork the **webandmobile** repository from instructor github to make the folder structure relatable to the content.
 
-![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson1/Sourcecode/images/2_Clone_repository.png)
+> ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson1/Sourcecode/images/2_Clone_repository.png)
 
-3. Created a demo file and sync to local
+**# Files creation and updating local and remote repositories**
 
- * Created a “Demo.txt” file and commit to main branch
+> 3. Created a demo file and sync to local
 
- ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_commit_main.png)
+>  * Created a “Demo.txt” file and commit to main branch
 
- * Sync repository
+>  ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_commit_main.png)
 
- ![Sync](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_sync.png)
+>  * Sync repository
 
-4. HTML document created
+>  ![Sync](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/3_sync.png)
 
-![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/4_html.png)
+> 4. HTML document created
 
-5. README.MD file
+> ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/4_html.png)
 
-![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/5_readme.png)
+> 5. README.MD file
 
-* index.html file is created locally.
-* README.MD file is created in the remote repository directly. **So did a pull and push to make a sync with repository**
+> ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/5_readme.png)
+
+> * index.html file is created locally.
+> * README.MD file is created in the remote repository directly. **So did a pull and push to make a sync with repository**
 
 6. Created a wiki page
 
@@ -43,17 +45,19 @@ Cloned the created repository into local machine using github desktop app. Also 
 
 More points and snips are added later.
 
-7. Branch created “test-branch”
+**# Branch creation and backmerge**
 
-![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/7_test-branch.png)
+> 7. Branch created “test-branch”
 
-* Did some changes to the index.html file and pushed the changes to the test-branch. 
+> ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/7_test-branch.png)
 
-* Created a pull request and merged the changes from test branch to the main branch.
+> * Did some changes to the index.html file and pushed the changes to the test-branch. 
 
-![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/7_pull%20request%20and%20merge.png)
+> * Created a pull request and merged the changes from test branch to the main branch.
 
-* _**Merge is done without any conflicts.**_
+> ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/7_pull%20request%20and%20merge.png)
+
+> * _**Merge is done without any conflicts.**_
 
 8. Issue created and described pull request
 
