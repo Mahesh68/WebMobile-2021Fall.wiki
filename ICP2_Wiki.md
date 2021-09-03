@@ -71,7 +71,9 @@ _**External css is added as below using link stylesheet reference**_
 
 ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/snips/colorGridCSSLink.PNG)
 
+# Output of this task
 
+![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/snips/colorGridCSSOutput.PNG)
 
 
 
