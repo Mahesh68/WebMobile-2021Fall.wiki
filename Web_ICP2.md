@@ -68,7 +68,7 @@ Parent container is created with custom width and height. A child div with grid 
 ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/snips/colorGridHTML.PNG)
 
 * Container is centered by using grid. I have used the flexbox also which gave the same result. As shown in the below snip commented css in the container css is using flex.
-* grid class is created with 85px x 85px blocks each.
+* grid class with display grid is created with 85px x 85px blocks each with 5px space between them. 
 
 ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/snips/colorGridCSS.PNG)
 
