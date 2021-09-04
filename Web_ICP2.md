@@ -63,6 +63,8 @@ Recent tabs images that are used
 
 * # Color grid task
 
+Parent container is created with custom width and height. A child div with grid class is created for the 3X3 grid to be in it.
+
 ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/snips/colorGridHTML.PNG)
 
 ![](https://github.com/Mahesh68/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/snips/colorGridCSS.PNG)
