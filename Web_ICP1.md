@@ -2,7 +2,7 @@ Welcome to the Webprogramming5552 wiki of ICP1!
 
 **# Webstorm installation**
 
-1. WebStorm installed on my machine
+1. WebStorm installed on my machine. Downloaded from the website and applied for the students license pack.
 
 > ![Webstorm](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/1_Webstorm_Installation.png)
 
@@ -33,11 +33,13 @@ Welcome to the Webprogramming5552 wiki of ICP1!
 > ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/4_html.png)
 
 > 5. README.MD file
-
+In this file data related to projects, wiki links, instructor details are added.
 > ![](https://github.com/Mahesh68/Webprogramming5552/blob/main/WebAndMobile_ICP1/images/5_readme.png)
 
 > * index.html file is created locally.
 > * README.MD file is created in the remote repository directly. **So did a pull and push to make a sync with repository**
+
+In the github desktop app first pull is done to get any changes from the remote repository. After that pull, push to origin is initiated successfully. So that a sync of remote and local is done.
 
 6. Created a wiki page
 
